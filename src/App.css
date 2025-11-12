@@ -1,0 +1,22 @@
+.app-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;  
+  flex-direction: column;
+  background: linear-gradient(to right, #261a3a, #21c0c0);
+ 
+  
+}
+
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: rgba(227, 5, 175, 0.7); background: linear-gradient(to right, #bf824c, #91455b);
+  display: flex;
+}
+
+
+
+  
+
+
